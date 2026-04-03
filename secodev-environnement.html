@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SECODEV - Expertise Environnementale</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Calibri', 'Segoe UI', 'Arial', sans-serif;
+            line-height: 1.5;
+            color: #1e2a3e;
+            background-color: #f0f4f8;
+            padding: 40px 20px;
+        }
+
+        /* Conteneur principal style page Word */
+        .word-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            padding: 50px 60px;
+            border-radius: 4px;
+        }
+
+        /* Titres */
+        h1 {
+            font-size: 32px;
+            color: #005a3c;
+            border-left: 6px solid #e67e22;
+            padding-left: 20px;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .subhead {
+            font-size: 20px;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            font-weight: 500;
+            border-bottom: 2px solid #e0e7ed;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 24px;
+            color: #005a3c;
+            margin-top: 35px;
+            margin-bottom: 15px;
+            font-weight: 600;
+            background: #eef5f0;
+            padding: 8px 15px;
+            border-radius: 4px;
+        }
+
+        h3 {
+            font-size: 20px;
+            color: #1e4663;
+            margin-top: 25px;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        /* Philosophie box */
+        .philo-box {
+            background: #f9fafb;
+            border-left: 5px solid #e67e22;
+            padding: 20px 25px;
+            margin: 20px 0;
+            font-style: normal;
+            border-radius: 0 8px 8px 0;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+
+        .philo-box p {
+            margin-bottom: 0;
+            font-size: 16px;
+            color: #2d3e50;
+        }
+
+        .citation {
+            background: #eef2f7;
+            padding: 15px 25px;
+            border-radius: 8px;
+            margin: 20px 0;
+            font-weight: 500;
+            border: 1px solid #dce5ec;
+        }
+
+        /* Tableaux responsifs */
+        .table-wrapper {
+            overflow-x: auto;
+            margin: 25px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+            background: white;
+        }
+
+        th {
+            background-color: #1e4663;
+            color: white;
+            padding: 12px 10px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        td {
+            border: 1px solid #d0dbe8;
+            padding: 10px 12px;
+            vertical-align: top;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9fbfd;
+        }
+
+        /* Processus 7 étapes */
+        .step-list {
+            list-style: none;
+            margin: 20px 0;
+        }
+
+        .step-item {
+            margin-bottom: 25px;
+            border-bottom: 1px solid #e2e8f0;
+            padding-bottom: 20px;
+        }
+
+        .step-number {
+            display: inline-block;
+            background: #e67e22;
+            color: white;
+            font-weight: bold;
+            width: 40px;
+            height: 40px;
+            text-align: center;
+            line-height: 40px;
+            border-radius: 50%;
+            margin-right: 15px;
+            font-size: 18px;
+        }
+
+        .step-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: #1e4663;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        .step-desc {
+            margin-top: 10px;
+            margin-left: 55px;
+        }
+
+        .step-desc ul {
+            margin-left: 20px;
+            margin-top: 8px;
+        }
+
+        /* Grille expertise sectorielle */
+        .expertise-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .expertise-card {
+            background: #f8fafc;
+            border-radius: 12px;
+            padding: 18px;
+            border: 1px solid #e2edf7;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+        }
+
+        .expertise-card h4 {
+            font-size: 20px;
+            color: #005a3c;
+            margin-bottom: 10px;
+            border-left: 4px solid #e67e22;
+            padding-left: 12px;
+        }
+
+        /* Liste des livrables */
+        .livrables-table th {
+            background-color: #2c5a2e;
+        }
+
+        /* Réseau d'experts */
+        .experts-table th {
+            background-color: #7e5a2c;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            text-align: center;
+            font-size: 12px;
+            color: #7f8c8d;
+            border-top: 1px solid #e0e7ed;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .word-container {
+                box-shadow: none;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="word-container">
+    <!-- En-tête principal -->
+    <h1>Service 06 · Expertise Environnementale</h1>
+    <div class="subhead">Études Environnementales · EIE · EIES · PGES · Audits · Surveillance environnementale · Catégories A, B et C</div>
+
+    <!-- Positionnement & Philosophie -->
+    <h2>Positionnement & Philosophie</h2>
+    <div class="philo-box">
+        <p>L'évaluation environnementale n'est pas une contrainte administrative : c'est un outil stratégique de maîtrise des risques, de création de valeur et de durabilité pour votre projet. Chez SECODEV, nous abordons chaque étude environnementale avec la même rigueur que l'ingénierie technique — parce que nous savons qu'une EIES mal conduite peut retarder un financement, bloquer une autorisation ou exposer un maître d'ouvrage à des recours coûteux.</p>
+    </div>
+    <p>Nos évaluations sont conformes à la réglementation mauritanienne (Ordonnance n°2007-037, Décret n°2004-094), aux Normes de performance IFC (PS1–PS6), aux Politiques opérationnelles de la Banque Mondiale (OP 4.01, OP 4.04, OP 4.36), aux Sauvegardes opérationnelles de la BAD (SO 1, SO 2, SO 3) et aux cadres AFD/Enabel. Elles sont produites dans les formats exigés par chaque bailleur, en français et en anglais selon les besoins.</p>
+
+    <div class="citation">
+        <strong>SECODEV</strong> réalise des études environnementales robustes, indépendantes et orientées solutions — de la phase de screening jusqu'au rapport de conformité final en phase d'exploitation.
+    </div>
+
+    <!-- Classification des projets -->
+    <h2>Classification des projets & niveau d'étude requis</h2>
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr><th>Catégorie</th><th>Type de projet</th><th>Études requises</th><th>Conformité bailleur</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>A</strong></td><td>Grands projets d'infrastructure : barrages, lignes HT, routes nationales, zones industrielles, projets miniers</td><td>EIES complète multi-composante, PGES détaillé, PGES-Chantier, PAR si déplacements involontaires<br><em>Équipe pluridisciplinaire obligatoire (botaniste, écologue, hydrogéologue, sociologue)</em></td><td>BM OP4.01 Cat. A · BAD SO1 niveau 1 · IFC PS1-6 · Divulgation publique 120 jours</td></tr>
+                <tr><td><strong>B</strong></td><td>Projets moyens : centrales solaires, systèmes AEP, STEP, bâtiments industriels, réhabilitation de routes</td><td>EIES simplifiée ou complète, PGES ciblé, Fiche Information Environnementale (FIE)</td><td>BM OP4.01 Cat. B · BAD SO1 niveau 2 · Enabel EIA standard</td></tr>
+                <tr><td><strong>C</strong></td><td>Petits projets à faible impact : forages ruraux, extensions de réseaux, réhabilitations légères</td><td>Notice d'Impact Environnemental (NIE), Clauses environnementales dans les marchés de travaux</td><td>Exigences minimales DRAE Mauritanie · Reporting simplifié bailleur</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Notre processus d'évaluation environnementale -->
+    <h2>Notre processus d'évaluation environnementale</h2>
+    <p>SECODEV conduit ses études environnementales en 7 phases séquentielles et documentées. Chaque phase produit des livrables précis, validés avec le client avant de passer à la suivante.</p>
+    <ul class="step-list">
+        <li class="step-item"><span class="step-number">01</span> <span class="step-title">Screening & Cadrage (Scoping)</span>
+            <div class="step-desc">Identification des enjeux environnementaux prioritaires et définition du périmètre d'étude.<br>
+                <ul><li>Visite de terrain préliminaire et identification des récepteurs sensibles</li><li>Analyse des textes réglementaires applicables (Mauritanie + bailleurs)</li><li>Identification des alternatives technologiques et de tracé</li><li>Élaboration du cahier des charges de l'EIES et du calendrier</li></ul>
+            </div>
+        </li>
+        <li class="step-item"><span class="step-number">02</span> <span class="step-title">État Initial de l'Environnement (EIE)</span>
+            <div class="step-desc">Caractérisation complète de l'environnement physique, biologique et humain.<br>
+                <ul><li>Milieu physique : climatologie, géologie, hydrogéologie, qualité de l'air et du bruit</li><li>Milieu biologique : flore, faune, zones sensibles</li><li>Milieu humain : démographie, économie locale, usages des terres, patrimoine culturel</li><li>Cartographie SIG de la zone d'influence directe et indirecte (ZID/ZII)</li></ul>
+            </div>
+        </li>
+        <li class="step-item"><span class="step-number">03</span> <span class="step-title">Identification & Évaluation des Impacts</span>
+            <div class="step-desc">Méthodologie rigoureuse (matrice de Léopold étendue).<br>
+                <ul><li>Matrice de Léopold : importance/probabilité/réversibilité</li><li>Impacts directs, indirects, cumulatifs et transfrontaliers</li><li>Analyse par phases : préparation du site, construction, exploitation, démantèlement</li><li>Évaluation des impacts résiduels après mesures d'atténuation</li></ul>
+            </div>
+        </li>
+        <li class="step-item"><span class="step-number">04</span> <span class="step-title">Plan de Gestion Environnementale & Sociale (PGES)</span>
+            <div class="step-desc">Document opérationnel central.<br>
+                <ul><li>Mesures d'atténuation, compensation et amélioration</li><li>Responsabilités claires : maître d'ouvrage, entreprise de travaux, prestataire environnemental</li><li>Budget PGES détaillé, PGES-Chantier, programme de surveillance et S&E</li></ul>
+            </div>
+        </li>
+        <li class="step-item"><span class="step-number">05</span> <span class="step-title">Consultation Publique & Divulgation</span>
+            <div class="step-desc">Inclusion des groupes vulnérables et des communautés affectées.<br>
+                <ul><li>Cartographie des parties prenantes</li><li>Séances d'information et consultations formelles</li><li>Documentation rigoureuse : listes de présence, PV signés, traduction locale</li><li>Diffusion publique (120 jours pour Cat. A BM)</li></ul>
+            </div>
+        </li>
+        <li class="step-item"><span class="step-number">06</span> <span class="step-title">Rapport Final EIES & Soumission</span>
+            <div class="step-desc">Rapport structuré selon exigences bailleurs.<br>
+                <ul><li>Rapport EIES complet + annexes techniques</li><li>Résumé Non Technique (RNT) français et arabe/hassanya</li><li>Réponses aux commentaires bailleurs, obtention du certificat DRAE Mauritanie / MEDD</li><li>Diffusion publique sur Infoshop BM / portail BAD</li></ul>
+            </div>
+        </li>
+        <li class="step-item"><span class="step-number">07</span> <span class="step-title">Surveillance & Audit en Phase Exploitation</span>
+            <div class="step-desc">Suivi du PGES et audits périodiques.<br>
+                <ul><li>Rapports de surveillance semestriels/annuels</li><li>Audits environnementaux périodiques, recommandations correctives</li><li>Gestion des incidents et révision du PGES</li></ul>
+            </div>
+        </li>
+    </ul>
+
+    <!-- Expertise sectorielle -->
+    <h2>Expertise sectorielle en environnement</h2>
+    <div class="expertise-grid">
+        <div class="expertise-card"><h4>⚡ Énergie solaire & BESS</h4><p>Impacts visuels, occupation des terres, gestion des panneaux en fin de vie, impacts avifaune, bruit des onduleurs. Conformité IFC PS3/PS6.</p></div>
+        <div class="expertise-card"><h4>💧 Eau & Assainissement</h4><p>Impacts sur les nappes phréatiques, qualité des eaux réceptrices, risques de contamination, gestion des boues de STEP.</p></div>
+        <div class="expertise-card"><h4>🏗️ Infrastructure & Routes</h4><p>Impacts sur biodiversité et corridors fauniques, poussières, vibrations, gestion déchets construction, ressources culturelles.</p></div>
+        <div class="expertise-card"><h4>🌾 Agriculture & Irrigation</h4><p>Qualité des sols, gestion des intrants agricoles, impacts zones humides et inondation, partage de la ressource en eau.</p></div>
+        <div class="expertise-card"><h4>🏥 Santé & Infrastructure sociale</h4><p>Gestion déchets médicaux et dangereux, risques biologiques, impacts nappes, conformité OMS effluents hospitaliers.</p></div>
+        <div class="expertise-card"><h4>⛏️ Industrie & Mines</h4><p>Qualité de l'air (poussières, gaz), gestion stériles et rejets, impacts eaux superficielles/souterraines, réhabilitation post-exploitation.</p></div>
+    </div>
+
+    <!-- Livrables types -->
+    <h2>Livrables types produits par SECODEV</h2>
+    <div class="table-wrapper">
+        <table class="livrables-table">
+            <thead><tr><th>Livrable</th><th>Contenu</th><th>Format</th><th>Bailleurs concernés</th></tr></thead>
+            <tbody>
+                <tr><td><strong>EIES complète</strong></td><td>État initial, identification des impacts, PGES, PAR si nécessaire, consultation publique, RNT</td><td>Rapport + Annexes SIG</td><td>BAD, BM, AFD, IFC</td></tr>
+                <tr><td><strong>EIES simplifiée</strong></td><td>Analyse des impacts principaux, mesures d'atténuation, clauses environnementales marchés travaux</td><td>Rapport synthétique</td><td>Enabel, AFD, IsDB</td></tr>
+                <tr><td><strong>PGES-Chantier</strong></td><td>Obligations environnementales de l'entreprise, plan de gestion des déchets, plan de gestion du trafic</td><td>Cahier des charges</td><td>Tous bailleurs</td></tr>
+                <tr><td><strong>Notice d'Impact (NIE)</strong></td><td>Analyse simplifiée pour projets Cat. C, mesures d'atténuation standard</td><td>Rapport court (15-30 p.)</td><td>Réglementation nationale</td></tr>
+                <tr><td><strong>Audit environnemental</strong></td><td>Évaluation de conformité du PGES, recommandations correctives, rapport de surveillance</td><td>Rapport périodique</td><td>Tous bailleurs</td></tr>
+                <tr><td><strong>Cartographie SIG</strong></td><td>Cartes thématiques : occupation des terres, zones sensibles, ZID/ZII, impacts</td><td>Cartes + Géodatabase</td><td>Tous bailleurs</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Réseau d'experts -->
+    <h2>Notre réseau d'experts spécialisés en environnement</h2>
+    <div class="table-wrapper">
+        <table class="experts-table">
+            <thead><tr><th>Spécialité</th><th>Missions concernées</th><th>Qualification</th></tr></thead>
+            <tbody>
+                <tr><td><strong>Botaniste / Écologue</strong></td><td>EIES Cat. A : inventaire flore, cartographie habitats, espèces protégées UICN</td><td>Master/PhD écologie végétale, terrain Afrique de l'Ouest</td></tr>
+                <tr><td><strong>Hydrogéologue</strong></td><td>Impacts sur nappes, études hydrologiques projets miniers et barrages, modélisation MODFLOW</td><td>Certifié AHI ou équivalent</td></tr>
+                <tr><td><strong>Acousticien</strong></td><td>Mesures de bruit (éolien, industrie, routes), cartes isophoniques, conformité IFC</td><td>Équipement certifié, logiciel SoundPLAN</td></tr>
+                <tr><td><strong>Expert patrimoine culturel</strong></td><td>Screening archéologique, procédure découverte fortuite, conformité BM OP4.11 / BAD SO4</td><td>Archéologue ou historien, expérience projets financés BM</td></tr>
+                <tr><td><strong>Spécialiste déchets dangereux</strong></td><td>EIES projets industriels/miniers, plans gestion matières dangereuses, conformité Bâle</td><td>Ingénieur chimiste certifié</td></tr>
+                <tr><td><strong>Expert changement climatique</strong></td><td>Analyse vulnérabilité, conformité IFC PS1 (risques climatiques), rapportage CCNUCC</td><td>Expérience GIEC/PNUD, ClimateWizard, CMIP6</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <footer>
+        SECODEV · Expertise Environnementale · Études conformes aux standards internationaux<br>
+        Contact & informations : www.secodev.com
+    </footer>
+</div>
+</body>
+</html>
